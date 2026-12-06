@@ -1,0 +1,30 @@
+<main class="app">
+  <header class="top">
+    <h1>Collibra export</h1>
+    <p class="muted">Export your content to Excel, limited to your entities.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">1</span> Select content</h2>
+    <p class="hint">You must choose one content type.</p>
+    <div id="types" class="types"></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span> Select attributes</h2>
+    <p class="hint">Choose the fields to include in your export. Identifiers are always included.</p>
+    <div id="entityRow" class="entity-row" hidden>
+      <label for="entity">Entity</label>
+      <select id="entity"></select>
+    </div>
+    <div id="attrs" class="attrs"></div>
+    <p class="info">The available attributes change depending on the selected content type.</p>
+  </section>
+
+  <div id="status" class="status" role="status" hidden></div>
+
+  <div class="actions">
+    <button id="reset" class="btn ghost" type="button">Reset selection</button>
+    <button id="generate" class="btn primary" type="button" disabled>Generate export</button>
+  </div>
+</main>
