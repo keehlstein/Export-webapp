@@ -1,0 +1,44 @@
+<main class="app">
+  <header class="top">
+    <h1>Collibra import <span id="envBadge" class="badge" hidden></span></h1>
+    <p class="muted">Drop your Excel file, test the import, then run it.</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="num">1</span> Your scope</h2>
+    <p id="scope" class="hint">Loading...</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span> Import file</h2>
+    <label id="drop" class="drop" for="file">
+      <input id="file" type="file" accept=".xlsx" />
+      <span id="dropText">Drop your Excel file here, or click to browse</span>
+    </label>
+    <div class="actions">
+      <button id="test" class="btn primary" type="button" disabled>Test import</button>
+    </div>
+  </section>
+
+  <section id="testCard" class="card" hidden>
+    <h2><span class="num">3</span> Test result</h2>
+    <p id="testStatus" class="hint"></p>
+    <div id="summary"></div>
+    <details>
+      <summary>Full report</summary>
+      <pre id="raw"></pre>
+    </details>
+  </section>
+
+  <section id="runCard" class="card" hidden>
+    <h2><span class="num">4</span> Run the import</h2>
+    <label class="check"><input id="confirm" type="checkbox" /> I have checked the test report and want to import this file in Collibra.</label>
+    <div class="actions">
+      <button id="run" class="btn primary" type="button" disabled>Run import</button>
+    </div>
+    <p id="runStatus" class="hint"></p>
+  </section>
+
+  <div id="status" class="status" role="status" hidden></div>
+  <p class="actions"><a id="exportLink" class="btn ghost" href="#" hidden>Go to the export</a></p>
+</main>
